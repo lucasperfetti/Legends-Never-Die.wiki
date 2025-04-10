@@ -4,7 +4,7 @@ Esta wiki contém a documentação do protótipo do jogo *Rebirth Clicker*, dese
 
 ## Seções da Wiki
 
-- [🎯 Público-Alvo](https://github.com/lucasperfetti/Projeto-Zero/wiki/competi%C3%A7%C3%A3o)
+- [🎯 Público-Alvo](https://github.com/lucasperfetti/Projeto-Zero/wiki/publico-alvo)
 - [🎮 Tipo de Jogo](https://github.com/lucasperfetti/Projeto-Zero/wiki/tipo-de-jogo)
 - [💻 Plataformas de Destino](https://github.com/lucasperfetti/Projeto-Zero/wiki/plataformas)
 - [🧬 Gênero](https://github.com/lucasperfetti/Projeto-Zero/wiki/g%C3%AAnero)
