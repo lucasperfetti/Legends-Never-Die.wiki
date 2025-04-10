@@ -1,5 +1,5 @@
 # 🧬 Gênero
 
 **Descrição:**  
-Simulação incremental (idle clicker) com elementos de fantasia e narrativa espiritual.
+Simulação incremental com elementos de fantasia e narrativa espiritual.
 
